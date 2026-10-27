@@ -40,7 +40,7 @@ Los 57 restantes **no tienen corrección publicada** por Debian. La mayoría est
 
 `npm audit --omit=dev` después del cambio: **found 0 vulnerabilities**.
 
-El cambio está en la rama `fix/vulnerabilidades-imagen` del proyecto. La imagen corregida sigue `healthy`, corre como `node` y conserva la base de datos.
+El cambio está en el pull request [amyjeanine/soporte-tecnico-corte2#1](https://github.com/amyjeanine/soporte-tecnico-corte2/pull/1). La imagen corregida sigue `healthy`, corre como `node` y conserva la base de datos.
 
 ## Costo del cambio
 
